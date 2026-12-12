@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>高博轩 · 工程手记</title>
+<style>
+:root{--paper:#fcfcf9;--sky:#edf4f5;--ink:#162a3b;--soft:#506475;--line:#d8e0e1;--accent:#b64026;--mono:Consolas,monospace;color-scheme:light}
+:root.dark{--paper:#131c21;--sky:#192933;--ink:#eff6f6;--soft:#b4c9d5;--line:#36454f;--accent:#ffa78e;color-scheme:dark}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}body{background:var(--paper);color:var(--ink);font:16px/1.75 'PingFang SC','Microsoft YaHei',system-ui,sans-serif}a,button{color:inherit;text-decoration:none;cursor:pointer}button{background:none;font:inherit;border:none;padding:0}a:hover,button:hover{color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:4px}svg{width:19px;height:19px;flex:none;vertical-align:middle}.wrap{width:min(1120px,86%);margin:auto}header,nav,.flex,.links,.tabs,footer,.brand{display:flex;align-items:center;gap:24px}header,footer,.flex{justify-content:space-between}header{height:82px;font-size:14px;position:relative;z-index:1}.brand{gap:10px;font-size:18px;font-weight:700}.brand canvas{width:44px;height:32px}nav{gap:36px}nav a{position:relative;padding:8px 0}nav a:first-child:after,.on:after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--accent)}#theme{border-left:1px solid var(--line);padding-left:26px;height:32px}.hero{position:relative;background:var(--sky);isolation:isolate;height:544px;overflow:hidden}#scene{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.intro{padding-top:67px}.loc,small,.meta{font:13px/1.5 var(--mono);color:var(--soft)}.loc,.links a,.meta{display:flex;align-items:center;gap:8px}.loc svg,.meta svg{width:16px}.loc{font-size:14px}h1{font:700 80px/1.25 'Songti SC',STSong,SimSun,serif;margin:12px 0 14px;display:flex;align-items:center;gap:16px}.seal{background:#c34329;color:#fff;font:16px/1.1 KaiTi,serif;padding:5px 3px;border-radius:3px;outline:1px solid #c34329;outline-offset:2px;transform:rotate(4deg)}.intro p{font-size:18px;line-height:1.9}.links{margin-top:26px;gap:26px;font-size:14px;font-weight:600}.links a{min-height:40px}.links a:first-child{background:var(--ink);color:var(--paper);padding:3px 20px;border-radius:5px}.links a:first-child:hover{background:var(--accent)}.links svg{width:17px}.links a:last-child svg{width:16px}.cap{position:absolute;right:7%;bottom:20px;color:white;font:12px var(--mono);text-shadow:0 1px 3px #162a3b}
+section{padding-top:52px}h2{font-size:28px;line-height:1.4}h2 small{margin-left:16px;font-size:14px;font-weight:400}.tabs{gap:28px;font-size:14px;color:var(--soft)}.tabs button{position:relative;padding:8px 0}.on{color:var(--ink);font-weight:bold}.flex{padding-bottom:20px;border-bottom:1px solid var(--ink)}.post{display:grid;grid-template-columns:200px 1fr auto;gap:32px;align-items:center;text-align:left;width:100%;padding:28px 0;border-bottom:1px solid var(--line)}.post canvas{width:100%;aspect-ratio:1.8;border-radius:5px}.post strong{display:block;font-size:22px;line-height:1.5;margin:8px 0}.post span:last-child,section p,footer{color:var(--soft);font-size:15px}.meta b{color:var(--accent);font-weight:500}.post>svg{height:24px;width:24px;transition:transform .2s}.post:hover>svg{transform:translate(3px,-3px)}#about{padding:72px 0}#about p{margin-top:20px;max-width:700px;font-size:16px}footer{border-top:1px solid var(--line);padding:24px 0;font-size:14px;flex-wrap:wrap}footer a{min-height:32px}dialog{background:var(--paper);color:var(--ink);width:min(710px,94%);border:0;border-radius:8px;padding:0;max-height:88dvh}dialog::backdrop{background:#06152199;backdrop-filter:blur(5px)}body:has(dialog[open]){overflow:hidden}article{padding:12px 48px 48px}dialog .flex{padding:12px 24px 0 48px;background:var(--paper);position:sticky;top:0;border:none}dialog button{width:44px;height:44px}article h3{margin:24px 0 8px;font-size:18px}article p{line-height:2;color:var(--soft)}article h2{margin-bottom:24px}article aside{border-left:3px solid var(--accent);background:var(--sky);padding:16px;margin:20px 0} [hidden]{display:none}
+@media(max-width:950px){.wrap{width:90%}.intro p{font-size:16px}.post{grid-template-columns:155px 1fr auto;gap:20px}.post strong{font-size:20px}.intro{padding-top:48px}}
+@media(max-width:720px){header{height:64px;gap:8px}.brand{font-size:16px;gap:5px}.brand canvas{width:32px;height:24px}nav{gap:16px;font-size:13px}nav a:first-child,.cap,h2 small{display:none}#theme{padding-left:12px}.intro{padding-top:30px}.hero{height:505px}h1{font-size:56px;gap:12px;margin:8px 0}.seal{font-size:12px}.intro p{font-size:15px}.links{margin-top:14px}.loc{font-size:12px}section{padding-top:28px}h2{font-size:22px}.tabs{gap:14px;font-size:13px}.flex{gap:8px;padding-bottom:12px}.post{grid-template-columns:1fr 95px;gap:14px;padding:22px 0}.post canvas{grid-column:2;grid-row:1;height:84px;object-fit:cover}.post>svg,.post span:last-child{display:none}.post strong{font-size:17px;margin:6px 0}.meta{font-size:12px;gap:5px}article{padding:12px 24px 32px}dialog .flex{padding:8px 12px 0 24px}#about{padding:40px 0}footer{gap:12px}}
+@media(max-width:370px){.tabs{gap:8px}.intro p{font-size:14px}.post{grid-template-columns:1fr 75px}.brand canvas{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+article pre{padding:16px;background:var(--sky);font:14px/1.65 var(--mono);border-left:3px solid var(--accent);white-space:pre-wrap;overflow-wrap:anywhere}article code{font:inherit}
+@media(max-width:480px){article pre{padding:10px;font-size:12px}article{padding-inline:16px}}
+</style></head>
+<body><div class="hero" id="home"><canvas id="scene" aria-hidden="true"></canvas>
+<header class="wrap"><a class="brand" href="#home"><canvas id="logo" width="132" height="96"></canvas>工程手记</a><nav><a href="#home">首页</a><a href="#notes">手记</a><a href="#about">关于我</a><button id="theme" title="切换深浅模式" aria-label="切换深浅模式"></button></nav></header>
+<div class="intro wrap"><div class="loc"><svg aria-hidden="true"   class="lucide lucide-map-pin"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />   <circle cx="12" cy="10" r="3" /> </svg> 石家庄 · 河北</div><h1>高博轩<span class="seal">工<br>程</span></h1><p>我做工程成本管理，也写代码。<br>这里记录我的造价实践、工具开发与现场见闻。</p><div class="links"><a href="mailto:gbx1152911395@outlook.com"><svg aria-hidden="true"   class="lucide lucide-mail"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />   <rect x="2" y="4" width="20" height="16" rx="2" /> </svg> 联系我</a><a href="https://github.com/ningyudaozu" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"   class="lucide lucide-arrow-up-right"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M7 7h10v10" />   <path d="M7 17 17 7" /> </svg></a></div></div><div class="cap">38°02′ N　114°31′ E　/　SHIJIAZHUANG</div></div>
+<main class="wrap"><section id="notes"><div class="flex"><h2>精选手记<small>FIELD NOTES</small></h2><div class="tabs" aria-label="手记分类"></div></div><div id="list"></div></section>
+<section id="about"><h2>关于我<small>ABOUT</small></h2><p>我叫高博轩，毕业于河北工程大学工程管理专业。2024 年在河北诺普建筑安装工程有限公司实习，2026 年 7 月加入河北大容建工，担任成本专员。</p><p>我的日常工作是根据施工台账核算综合单价，跟踪项目成本变化。我用 CAD 和广联达识图算量，也用 Excel 和自己开发的工具做核算。希望长期在石家庄从事工程成本管理，继续到现场了解每一笔成本的来处。</p></section>
+<footer><a href="mailto:gbx1152911395@outlook.com"><svg aria-hidden="true"   class="lucide lucide-mail"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />   <rect x="2" y="4" width="20" height="16" rx="2" /> </svg> gbx1152911395@outlook.com</a><a href="#home">回到顶部 <svg aria-hidden="true"   class="lucide lucide-arrow-up"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="m5 12 7-7 7 7" />   <path d="M12 19V5" /> </svg></a></footer></main>
+<dialog aria-labelledby="heading"><div class="flex"><small></small><button title="关闭" aria-label="关闭"><svg aria-hidden="true"   class="lucide lucide-x"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M18 6 6 18" />   <path d="m6 6 12 12" /> </svg></button></div><article></article></dialog>
+<script>
+const $=s=>document.querySelector(s), theme=$('#theme'), root=document.documentElement;
+const posts=[['技术手记','2026','企业定额云平台：一笔单价是怎么算出来的？','用 TypeScript 和 Decimal 计算费用，再用审核快照保留当时的计算依据。',
+`<p>我独立开发大容企业定额分析平台时，想解决一个具体问题：上个月审核过的综合单价，今天还能按当时的台账和取费规则算出来吗？</p>
+<h3>先把台账和工程量对应起来</h3>
+<p>我用 Next.js 和 TypeScript 开发应用，用 Prisma 读写 PostgreSQL。数据按项目和合同组织，每个分部工程都要关联工程量、人工、材料和机械台账。这样，复核人可以从单价一路查回对应的施工记录。</p>
+<h3>用 Decimal 算一笔人工费</h3>
+<p>以人工费为例，假设某分部完成了 80 m³，合计用了 12.5 个工日，每工日 240 元。下面是简化的 TypeScript 示例，只算综合单价中的人工部分。</p>
+<pre><code>import { Prisma } from '@prisma/client'
+const D = Prisma.Decimal
+
+function laborPerUnit(
+  days: string,
+  rate: string,
+  volume: string
+) {
+  const qty = new D(volume)
+  if (qty.lte(0)) return null
+  const cost = new D(days).mul(rate)
+  return cost.div(qty)
+}
+
+laborPerUnit('12.5', '240', '80')
+  ?.toFixed(2) // 37.50</code></pre>
+<p>先乘出人工费 3,000 元，再除以工程量，得到 37.50 元/m³。把十进制字符串直接交给 Decimal，可以避免先转成浮点数带来的误差。工程量为零或负数时，示例返回 null，提示这笔数据需要复核。最后的 toFixed(2) 只负责显示两位小数。</p>
+<h3>为什么要留审核快照？</h3>
+<p>假如日工资后来调到 260 元，同样的工作量再算一次，人工单价就变成了 40.63 元/m³。审核快照保留了原来的核算结果。把两次计算放在一起，就能看出差额来自工资标准，工日和工程量都没变。</p>`]];
+const modal=$('dialog');
+posts.forEach(([category,year,title,desc,body],i)=>{
+ const b=document.createElement('button');b.className='post';b.innerHTML='<canvas width="640" height="356"></canvas><span><span class="meta"><b>'+category+'</b>　/　'+year+'</span><strong>'+title+'</strong><span>'+desc+'</span></span><svg aria-hidden="true"   class="lucide lucide-arrow-up-right"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M7 7h10v10" />   <path d="M7 17 17 7" /> </svg>';
+ b.onclick=()=>{$('dialog small').textContent=category+' / '+year;$('article').innerHTML='<h2 id="heading">'+title+'</h2>'+body;modal.showModal();modal.scrollTop=0};$('#list').append(b)
+});
+$('dialog button').onclick=()=>modal.close();modal.onclick=e=>{if(e.target===modal&&e.target.getBoundingClientRect().left>e.clientX)modal.close()};
+if(posts.length>1) ['全部',...posts.map(p=>p[0])].forEach((t,i)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{for(const x of $('.tabs').children){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)};[...$('#list').children].forEach((x,j)=>x.hidden=!!i&&i!==j+1)};$('.tabs').append(b);if(!i)b.click()});
+function draw(){
+const dark=root.classList.contains('dark');theme.innerHTML=dark?'<svg aria-hidden="true"   class="lucide lucide-sun"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <circle cx="12" cy="12" r="4" />   <path d="M12 2v2" />   <path d="M12 20v2" />   <path d="m4.93 4.93 1.41 1.41" />   <path d="m17.66 17.66 1.41 1.41" />   <path d="M2 12h2" />   <path d="M20 12h2" />   <path d="m6.34 17.66-1.41 1.41" />   <path d="m19.07 4.93-1.41 1.41" /> </svg>':'<svg aria-hidden="true"   class="lucide lucide-moon"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /> </svg>';
+const e=$('#scene'),w=e.clientWidth,h=e.clientHeight,m=w<=720;e.width=w*2;e.height=h*2;let c=e.getContext('2d');c.scale(2,2);
+let seed=7,R=()=> (seed=seed*16807%2147483647)/2147483647;
+function rect(x,y,a,b,k){c.fillStyle=k;c.fillRect(x,y,a,b)}
+function sun(x,y,r){c.fillStyle=dark?'#ffdb9f':'#ed603e';c.beginPath();c.arc(x,y,r,0,7);c.fill()}
+let ink=dark?'#a8c6d4':'#193950';function l(x,y,a,b,t=1){c.strokeStyle=ink;c.lineWidth=t;c.beginPath();c.moveTo(x,y);c.lineTo(a,b);c.stroke()}
+rect(0,0,w,h,dark?'#192933':'#edf4f5');sun(w*(m?.39:.66),m?354:195,m?32:60);
+function hill(i){let phases=Array.from({length:9},()=>R()*8);for(let x=0;x<w;x+=.5){let y=(m?382:247)+i*(m?21:46)+Math.max(0,.76-x/w)*(m?90:560);phases.forEach((p,j)=>y+=Math.sin(p+x*.012*2**j)*(m?12:25)*.58**j);rect(x,y,.5,h,(dark?['#394959','#344452','#2c3947','#253542','#182531','#0f1923']:['#d2e1e6','#b7cfd9','#97b9c8','#7298ac','#416985','#203d56'])[i])}}
+for(let i=0;i<4;i++)hill(i);
+let X=w*(m?.73:.81),s=m?Math.min(.52,w/760):Math.min(w/1260,1.16),Y=x=>(m?439:377)-(x-X)*.085,A=X-510*s;
+for(let x=A;x<w;x+=82*s)l(x,Y(x),x,h,4*s);
+for(let [x,z] of [[X-310*s,.68*s],[X,s]]){let y=Y(x);for(let j=0;j<2;j++){let q=x+j*13*z;for(let a of [-1,1])for(let i=0;i<19;i++){let u=x+a*(180-i*8)*z;l(q,y-(211-i*5.2)*z,u,Y(u),.72*z)}l(q,y-225*z,q+(j?8:-8)*z,y+125*z,6*z)}for(let a of [213,106,8])l(x-4*z,y-a*z,x+17*z,y-a*z,5*z)}
+for(let x=A;x<w;x+=7*s)l(x,Y(x),x,Y(x)-7*s,.8);for(let a of [-7,-4,0])l(A,Y(A)+a*s,w,Y(w)+a*s,(a?1:5)*s);
+hill(4);hill(5);for(let x=0;x<w;x+=3)for(let y=m?395:305;y<h;y+=3)if(y>(m?402:307)+Math.max(0,.8-x/w)*(m?100:410)+R()*55)rect(x,y,1,1,'#ffffff45');
+let img=c.getImageData(0,0,e.width,e.height),p=img.data;for(let i=0;i<p.length;i+=4){let a=18*(R()-.5);for(let j=0;j<3;j++)p[i+j]+=a}c.putImageData(img,0,0);
+c=$('#logo').getContext('2d');c.clearRect(0,0,132,96);sun(93,23,16);for(let i=0;i<4;i++){l(3+i*15,82,49+i*6,12+i*14,6);l(49+i*6,12+i*14,91+i*12,82,6)}
+document.querySelectorAll('.post canvas').forEach((el,i)=>{c=el.getContext('2d');rect(0,0,640,356,['#16496b','#183b37','#eedfcb'][i]);ink='#ffffff20';for(let x=0;x<650;x+=32){l(x,0,x,356);l(0,x,640,x)}
+if(!i){ink='#d1eef5';c.save();c.translate(290,60);for(let h=0;h<11;h++)for(let [a,b,n] of [[-235,93,10],[309,132,15]]){let y=h*30;l(0,y,a,y+b,2);l(0,y+6,a,y+6+b);for(let j=0;j<=n;j++){let x=a*j/n,t=y+b*j/n;l(x,t,x,t+30,2)}}c.restore()}
+else if(i===1){c.font='22px Consolas';['def unit_cost(rows):','    qty = sum_qty(rows)','    if qty == 0:','        return None','    cost = sum_cost(rows)','    return cost / qty'].forEach((v,j)=>{c.fillStyle=j%2?'#f6dd98':'#b0f3da';c.fillText(v,92,79+j*42)})}
+else{ink='#233f54';sun(434,144,78);for(let x of [193,216])l(x,80,x,356,5);for(let j=0;j<13;j++)l(193,80+j*22,216,102+j*22,3);for(let y of [80,96])l(35,y,583,y,4);for(let x=35;x<580;x+=20)l(x,80,x+20,96,2);l(204,25,204,80,5);for(let x of [44,430,545])l(204,25,x,80,2);l(461,96,461,264,3);l(448,265,474,265,10)}})}
+root.classList.toggle('dark',matchMedia('(prefers-color-scheme: dark)').matches);theme.onclick=()=>{root.classList.toggle('dark');draw()};window.onresize=draw;draw();
+</script></body></html>
+<!-- Lucide icons
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
